@@ -42,4 +42,3 @@
 - Low-memory R8 minification & resource shrinking enabled for release builds
 - Coroutine Dispatchers.IO for network and local storage tasks
 - Proper lifecycle cleanup for SpeechRecognizer and TextToSpeech
-prk parshu. ram. kumar
