@@ -1,9 +1,5 @@
 # Sony AI — Native Android Source Code (Kotlin + Jetpack Compose)
 
-> **Developer / निर्माता:** परशुराम कुमार (Parshuram Kumar)
-> **DOB:** 13 फरवरी 2009 · **Education:** मैट्रिक पास
-> **Address:** ग्राम चैनपुर, पोस्ट जोठा, थाना रजौन, जिला बांका, बिहार, भारत (पिन कोड: 813109)
-
 > **Important Note / महत्वपूर्ण सूचना:**
 > इस वेब एनवायरनमेंट में Android SDK / Gradle / Java उपलब्ध नहीं है, इसलिए यहाँ से सीधे compiled `.apk` फाइल जनरेट नहीं की जा सकती।
 > नीचे दिया गया प्रोजेक्ट **100% असली Native Android (Kotlin + Jetpack Compose, Android 11+ / API 30–35)** सोर्स कोड है, जिसे आप **2 मिनट में GitHub Actions** या **Android Studio** से `.apk` में बदल सकते हैं।
